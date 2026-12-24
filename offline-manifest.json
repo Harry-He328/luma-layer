@@ -1,0 +1,100 @@
+{
+ "version": "6532d5e9bf",
+ "core": [
+  {
+   "url": "./assets/heic-Byv6pMRE.js",
+   "size": 1352103
+  },
+  {
+   "url": "./assets/index-C9Nop6Yv.css",
+   "size": 37376
+  },
+  {
+   "url": "./assets/index-Xfw5WfIP.js",
+   "size": 169189
+  },
+  {
+   "url": "./assets/mediapipe-wxSNdiKj.js",
+   "size": 153124
+  },
+  {
+   "url": "./assets/ort-BE1dXMfd.js",
+   "size": 51141
+  },
+  {
+   "url": "./assets/rolldown-runtime-C_36Fl_j.js",
+   "size": 980
+  },
+  {
+   "url": "./icons/apple-touch-icon.png",
+   "size": 16406
+  },
+  {
+   "url": "./icons/favicon-32.png",
+   "size": 1789
+  },
+  {
+   "url": "./icons/icon-192.png",
+   "size": 17657
+  },
+  {
+   "url": "./icons/icon-512.png",
+   "size": 52680
+  },
+  {
+   "url": "./icons/maskable-512.png",
+   "size": 55140
+  },
+  {
+   "url": "./index.html",
+   "size": 4713
+  },
+  {
+   "url": "./manifest.webmanifest",
+   "size": 830
+  }
+ ],
+ "runtime": [
+  {
+   "url": "./mediapipe/vision_wasm_internal.js",
+   "size": 336883
+  },
+  {
+   "url": "./mediapipe/vision_wasm_internal.wasm",
+   "size": 14754812
+  },
+  {
+   "url": "./models/face-parser-q8.onnx",
+   "size": 13399055
+  },
+  {
+   "url": "./models/face_landmarker.task",
+   "size": 3758596
+  },
+  {
+   "url": "./models/hand_landmarker.task",
+   "size": 7819105
+  },
+  {
+   "url": "./models/human-parser-q8.onnx",
+   "size": 28837959
+  },
+  {
+   "url": "./models/pose_landmarker_full.task",
+   "size": 9398198
+  },
+  {
+   "url": "./models/ppmatting-human.onnx",
+   "size": 35947281
+  },
+  {
+   "url": "./ort/ort-wasm-simd-threaded.mjs",
+   "size": 24738
+  },
+  {
+   "url": "./ort/ort-wasm-simd-threaded.wasm",
+   "size": 14848852
+  }
+ ],
+ "totalBytes": 131038607
+}

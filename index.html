@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>光栈 LumaLayer · 原图选区特效</title>
+  <meta name="description" content="离线可用的本机人像选区特效工具：原图保留，人像/部位选区直接加马赛克、模糊与局部遮罩；抠图换背景可选。图片全程留在设备上。" />
+  <meta name="theme-color" content="#0c0d10" />
+  <meta name="app-version" content="6532d5e9bf" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="光栈" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <style>html,body{color:#f2efe8;background:#0c0d10;margin:0}</style>
+  <script type="module" crossorigin src="./assets/index-Xfw5WfIP.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-C_36Fl_j.js">
+  <link rel="modulepreload" crossorigin href="./assets/ort-BE1dXMfd.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-C9Nop6Yv.css">
+</head>
+<body>
+  <div id="app" class="app empty">
+    <header class="topbar">
+      <div class="brand" aria-label="光栈 LumaLayer">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
+            <rect x="4" y="12" width="22" height="22" rx="6" fill="#7b5cff" opacity=".55" transform="rotate(-8 15 23)"/>
+            <rect x="11" y="8" width="22" height="22" rx="6" fill="#f2efe8" transform="rotate(6 22 19)"/>
+            <circle cx="21" cy="18" r="5.2" fill="#0c0d10"/>
+            <path d="M12 30c1.5-5 5-8 9-8s7.5 3 9 8" fill="#0c0d10"/>
+            <rect x="26" y="22" width="10" height="10" rx="3" fill="#c8ff4d"/>
+          </svg>
+        </span>
+        <span class="brand-text"><b>光栈</b><small>LUMA LAYER</small></span>
+      </div>
+      <div class="top-actions">
+        <button class="tbtn newphoto" id="btnNewPhoto" data-act="newphoto" title="新照片" aria-label="新照片"></button>
+        <button class="tbtn" id="btnUndo" data-act="undo" title="撤销" aria-label="撤销" disabled></button>
+        <button class="tbtn" id="btnRedo" data-act="redo" title="重做" aria-label="重做" disabled></button>
+        <button class="tbtn compare" id="btnCompare" data-act="compare" title="切换查看原图" aria-label="对比原图" aria-pressed="false" disabled></button>
+        <button class="tbtn primary" id="btnExport" data-act="export" title="导出" aria-label="导出" disabled></button>
+        <button class="tbtn" id="btnInfo" data-act="engine" title="引擎与离线" aria-label="引擎与离线" disabled></button>
+      </div>
+    </header>
+    <button class="update-bar" id="updateBar" data-act="apply-update" hidden>有新版本 · 点此更新</button>
+    <main class="workspace">
+      <section class="stage-wrap" id="stageWrap">
+        <canvas id="stage" aria-label="画布"></canvas>
+        <div class="stage-badge" id="stageBadge" hidden></div>
+        <button class="zoom-hud" id="zoomHud" hidden></button>
+        <div class="empty" id="empty"></div>
+      </section>
+      <aside class="panel" id="panel" aria-label="编辑面板">
+        <div class="panel-handle" aria-hidden="true"><i></i></div>
+        <div class="scope-bar" id="scopeBar" hidden></div>
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+        <div class="panel-body" id="panelBody"></div>
+      </aside>
+    </main>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+    <div id="busyRoot"></div>
+    <div id="modalRoot"></div>
+  </div>
+  <input type="file" id="filePick" accept="image/*" hidden />
+  <input type="file" id="fileCamera" accept="image/*" capture="environment" hidden />
+  <input type="file" id="fileBg" accept="image/*" hidden />
+</body>
+</html>
